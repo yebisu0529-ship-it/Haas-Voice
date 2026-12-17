@@ -30,6 +30,8 @@ Google Play 以外での APK 配布です。Google Play プロテクトがスキ
 
 フロートを動かすときは、指を置いたらすぐにドラッグします。標準の「入力中だけ表示」では、キーボードを閉じると録音が取り消され、波形も消えます。物理キーボードなどを使う場合は「常に表示」も選べます。
 
+> **決済アプリなどについて:** PayPay のように、セキュリティのためユーザー補助サービスが有効な間は利用を制限するアプリがあります。直接入力をアプリ内でオフにしたりフロートを一時停止したりしても、Android のユーザー補助の許可自体は残るため、この制限は回避できません。その場合は Android の「ユーザー補助」で「Haas-ja 直接入力」をオフにしてください。ユーザー補助を使わない「Haas 音声キーボード」や「コピーして貼り付け」は、直接入力を許可しなくても利用できます。
+
 [Galaxy で5つの操作を見る（39秒・日本語字幕付き）](https://yebisu0529-ship-it.github.io/Haas-Voice/#demo)　·　[タップ](https://yebisu0529-ship-it.github.io/Haas-Voice/media/tap.mp4)　·　[文中に挿入](https://yebisu0529-ship-it.github.io/Haas-Voice/media/hold.mp4)　·　[置換と取り消し](https://yebisu0529-ship-it.github.io/Haas-Voice/media/edit.mp4)　·　[移動と録音の取り消し](https://yebisu0529-ship-it.github.io/Haas-Voice/media/gestures.mp4)
 
 デモは開発時に Galaxy S26 Ultra で撮影しました。スピーカーから流した合成音声を実機のマイクで拾って認識しています。動画は等速で、再生に使った音声を合わせています。
